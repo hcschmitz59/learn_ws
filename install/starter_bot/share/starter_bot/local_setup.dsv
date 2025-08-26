@@ -1,0 +1,2 @@
+source;share/starter_bot/environment/ament_prefix_path.sh
+source;share/starter_bot/environment/path.sh

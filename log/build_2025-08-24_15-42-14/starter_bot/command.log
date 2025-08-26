@@ -1,0 +1,6 @@
+Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcschmitz/learn_ws/src/starter_bot -DCMAKE_INSTALL_PREFIX=/home/hcschmitz/learn_ws/install/starter_bot
+Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcschmitz/learn_ws/src/starter_bot -DCMAKE_INSTALL_PREFIX=/home/hcschmitz/learn_ws/install/starter_bot
+Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot
+Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot

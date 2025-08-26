@@ -1,0 +1,33 @@
+[0.011s] Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+[0.042s] Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+[0.051s] Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot
+[0.055s] -- Install configuration: ""
+[0.055s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/config
+[0.055s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/config/mapper_params_online_async.yaml
+[0.055s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/launch
+[0.055s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/launch/launch_sim.launch.py
+[0.055s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/launch/bot.launch.py
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/starter_bot.xacro
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/robot.urdf.xacro
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/lidar.xacro
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/out.urdf
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/gazebo_control.xacro
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/urdf/inertial_macros.xacro
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/worlds
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/package_run_dependencies/starter_bot
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/parent_prefix_path/starter_bot
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/ament_prefix_path.sh
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/ament_prefix_path.dsv
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/path.sh
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/path.dsv
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.bash
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.sh
+[0.056s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.zsh
+[0.057s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.dsv
+[0.057s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/package.dsv
+[0.057s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/packages/starter_bot
+[0.057s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/cmake/starter_botConfig.cmake
+[0.057s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/cmake/starter_botConfig-version.cmake
+[0.057s] -- Up-to-date: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/package.xml
+[0.058s] Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot

@@ -1,0 +1,42 @@
+[0.028s] Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcschmitz/learn_ws/src/starter_bot -DCMAKE_INSTALL_PREFIX=/home/hcschmitz/learn_ws/install/starter_bot
+[0.514s] -- The C compiler identification is GNU 11.4.0
+[1.681s] -- The CXX compiler identification is GNU 11.4.0
+[2.654s] -- Detecting C compiler ABI info
+[2.889s] -- Detecting C compiler ABI info - done
+[2.899s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.900s] -- Detecting C compile features
+[2.901s] -- Detecting C compile features - done
+[2.908s] -- Detecting CXX compiler ABI info
+[3.223s] -- Detecting CXX compiler ABI info - done
+[3.234s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.235s] -- Detecting CXX compile features
+[3.239s] -- Detecting CXX compile features - done
+[3.270s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.652s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.877s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.022s] -- Added test 'lint_cmake' to check CMake code style
+[4.026s] -- Added test 'xmllint' to check XML markup files
+[4.032s] -- Configuring done
+[4.052s] -- Generating done
+[4.062s] -- Build files have been written to: /home/hcschmitz/learn_ws/build/starter_bot
+[4.070s] Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hcschmitz/learn_ws/src/starter_bot -DCMAKE_INSTALL_PREFIX=/home/hcschmitz/learn_ws/install/starter_bot
+[4.077s] Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+[4.149s] Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hcschmitz/learn_ws/build/starter_bot -- -j12 -l12
+[4.166s] Invoking command in '/home/hcschmitz/learn_ws/build/starter_bot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot
+[4.183s] -- Install configuration: ""
+[4.188s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/package_run_dependencies/starter_bot
+[4.191s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/parent_prefix_path/starter_bot
+[4.193s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/ament_prefix_path.sh
+[4.194s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/ament_prefix_path.dsv
+[4.194s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/path.sh
+[4.194s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/environment/path.dsv
+[4.194s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.bash
+[4.195s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.sh
+[4.195s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.zsh
+[4.196s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/local_setup.dsv
+[4.196s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/package.dsv
+[4.196s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/ament_index/resource_index/packages/starter_bot
+[4.196s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/cmake/starter_botConfig.cmake
+[4.196s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/cmake/starter_botConfig-version.cmake
+[4.199s] -- Installing: /home/hcschmitz/learn_ws/install/starter_bot/share/starter_bot/package.xml
+[4.203s] Invoked command in '/home/hcschmitz/learn_ws/build/starter_bot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hcschmitz/learn_ws/build/starter_bot

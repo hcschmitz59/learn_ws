@@ -1,0 +1,9 @@
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/uninstall.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/starter_bot_uninstall.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/test.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/edit_cache.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/rebuild_cache.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/list_install_components.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/install.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/install/local.dir
+/home/hcschmitz/learn_ws/build/starter_bot/CMakeFiles/install/strip.dir
